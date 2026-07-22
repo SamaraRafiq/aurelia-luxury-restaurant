@@ -1,0 +1,1232 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>AURELIA | Crafted by Nature. Elevated by Luxury.</title>
+
+    <meta name="description"
+        content="Premium Luxury Organic Food Experience">
+
+    <!-- Tailwind -->
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts -->
+
+    <link rel="preconnect"
+        href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+
+    <link rel="stylesheet"
+        href="css/style.css">
+
+</head>
+
+<body class="bg-[#050505] text-white overflow-x-hidden">
+
+
+    <!-- =========================================
+     SECTION 1 : PREMIUM LOADER
+========================================== -->
+
+<div id="loader"
+    class="fixed inset-0 z-[9999] flex items-center justify-center bg-[#050505]">
+
+    <div class="text-center">
+
+        <!-- Rotating Ring -->
+        <div class="loader-ring mx-auto mb-8"></div>
+
+        <!-- Brand Name -->
+        <h1 class="loader-logo text-6xl text-[#F7F2E8] tracking-[0.35em] uppercase">
+            Aurelia
+        </h1>
+
+        <!-- Tagline -->
+        <p class="loader-text mt-4 text-sm tracking-[0.45em] uppercase text-[#D4AF37]">
+            Crafted by Nature • Elevated by Luxury
+        </p>
+
+    </div>
+
+</div>
+
+<!-- =========================================
+     GLOBAL ANIMATED BACKGROUND
+========================================== -->
+
+<div class="fixed inset-0 -z-10 overflow-hidden">
+
+    <!-- Base Gradient -->
+    <div class="absolute inset-0 bg-base"></div>
+
+    <!-- Aurora Glow -->
+    <div class="aurora aurora-1"></div>
+    <div class="aurora aurora-2"></div>
+
+    <!-- Floating Orbs -->
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+
+    <!-- Noise Texture -->
+    <div class="noise"></div>
+
+</div>
+
+<!-- ==================================================
+     COMPONENT 03 : PREMIUM GLASS NAVBAR
+=================================================== -->
+
+<header id="navbar"
+class="fixed top-0 left-0 w-full z-50 transition-all duration-500">
+
+<nav class="max-w-7xl mx-auto mt-6 px-8">
+
+<div class="glass-nav rounded-full">
+
+<!-- Logo -->
+
+<a href="#"
+class="logo">
+
+AURELIA
+
+</a>
+
+<!-- Desktop Menu -->
+
+<ul class="nav-links">
+
+<ul class="nav-links">
+
+<li><a href="#home">Home</a></li>
+
+<li><a href="#story">Story</a></li>
+
+<li><a href="#collection">Collection</a></li>
+
+<li><a href="#experience">Experience</a></li>
+
+<li><a href="#gallery">Gallery</a></li>
+
+<li><a href="#Contact">Contact</a></li>
+
+</ul>
+
+<!-- CTA -->
+
+<a href="#Contact"
+class="reserve-btn">
+
+Reserve
+
+</a>
+
+</div>
+
+</nav>
+
+</header>
+
+<!-- =========================================
+     COMPONENT 04 : SCROLL PROGRESS BAR
+========================================= -->
+
+<div id="scroll-progress"></div>
+
+<!-- COMPONENT 05 : CUSTOM CURSOR -->
+
+<div id="cursor"></div>
+<div id="cursor-glow"></div>
+
+<!-- Section Title -->
+<div class="section-heading">
+
+
+   <h2 class="section-title">
+    Where Luxury Meets Culinary Art
+</h2>
+
+<p class="section-description">
+    Experience a world of refined flavors, timeless elegance, and exceptional craftsmanship—where every detail is designed to create an unforgettable dining journey.
+</p>
+
+</div>
+
+
+
+<!-- ==================================================
+SECTION 01 : HERO
+================================================== -->
+
+<section id="home" class="hero min-h-screen flex items-center">
+
+    <div class="max-w-7xl mx-auto w-full grid lg:grid-cols-2 gap-16 items-center">
+
+        <!-- Left -->
+
+        <div>
+
+            <span class="badge">
+                Premium Luxury Dining
+            </span>
+
+            <h1 class="hero-title mt-8">
+                Crafted For
+                <span>Extraordinary</span>
+                Taste
+            </h1>
+
+            <p class="hero-text mt-8">
+                Discover handcrafted dishes made with premium organic ingredients,
+                timeless recipes, and unforgettable culinary experiences.
+            </p>
+
+            <div class="flex gap-5 mt-10">
+
+                <a href="#" class="btn-primary">
+                    Explore Menu
+                </a>
+
+                <a href="#" class="hero-btn-outline">
+                    Our Story
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- Right -->
+
+        <div class="relative flex justify-center">
+
+            <div class="hero-image">
+
+                <img
+                src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=700"
+                alt="Food">
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Scroll -->
+
+    <div class="scroll-indicator">
+
+        Scroll
+
+    </div>
+
+</section>
+
+
+<!-- ==================================================
+SECTION 02 : BRAND STORY
+================================================== -->
+
+<section id="story">
+
+    <div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-20 items-center">
+
+        <!-- Image -->
+
+        <div class="story-image">
+
+            <img src="https://images.unsplash.com/photo-1515003197210-e0cd71810b5f?w=900"
+                 alt="Brand Story">
+
+        </div>
+
+        <!-- Content -->
+
+        <div class="story-content">
+
+            <span class="badge">
+                Our Story
+            </span>
+
+            <h2 class="section-title mt-8">
+
+                Every Dish Has
+                A Story.
+
+            </h2>
+
+            <p class="story-text">
+
+                At Aurelia, every ingredient is selected with care,
+                every recipe is crafted with passion, and every meal
+                is designed to create unforgettable memories.
+
+            </p>
+
+            <p class="story-text">
+
+                Inspired by nature and refined through modern culinary
+                artistry, Aurelia transforms simple ingredients into
+                extraordinary experiences.
+
+            </p>
+
+            <a href="#" class="btn-primary mt-10">
+
+                Discover More
+
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+    <!-- ==================================================
+SECTION 03 : SIGNATURE COLLECTION
+================================================== -->
+
+<section id="collection">
+
+    <div class="section-heading">
+
+        <span class="section-tag">
+            Signature Collection
+        </span>
+
+        <h2 class="section-title">
+            Crafted Masterpieces
+        </h2>
+
+    </div>
+
+    <div class="menu-grid">
+
+        <div class="menu-card large">
+
+            <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=900">
+
+            <div class="menu-overlay">
+
+                <h3>Golden Truffle Steak</h3>
+
+                <span>$68</span>
+
+            </div>
+
+        </div>
+
+        <div class="menu-card">
+
+            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=900">
+
+            <div class="menu-overlay">
+
+                <h3>Italian Pizza</h3>
+
+                <span>$42</span>
+
+            </div>
+
+       <div class="menu-card">
+
+    <img src="https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=900&q=80"
+         alt="Grilled Salmon">
+
+    <div class="menu-overlay">
+
+        <h3>Grilled Salmon</h3>
+
+        <span>$42</span>
+
+    </div>
+
+</div>
+    </div>
+
+</div>
+
+            </div>
+
+        </div>
+
+        <div class="menu-card wide">
+
+            <img src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=900">
+
+            <div class="menu-overlay">
+
+                <h3>Seafood Selection</h3>
+
+                <span>$88</span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ==================================================
+SECTION 04 : WHY AURELIA
+================================================== -->
+
+<section id="experience">
+
+    <div class="why-grid">
+
+        <!-- Left -->
+
+        <div class="why-left">
+
+            <span class="section-tag">
+                Why Aurelia
+            </span>
+
+            <h2 class="section-title mt-8">
+
+                Luxury Is
+                Crafted,
+                Not Created.
+
+            </h2>
+
+            <p class="story-text">
+
+                Every ingredient, every texture and every detail
+                is designed to deliver an unforgettable experience.
+
+            </p>
+
+        </div>
+
+        <!-- Right -->
+
+        <div class="why-right">
+
+            <div class="feature-card">
+
+                <div class="feature-number">
+                    01
+                </div>
+
+                <h3>Organic Ingredients</h3>
+
+                <p>
+                    Locally sourced seasonal ingredients selected every morning.
+                </p>
+
+            </div>
+
+            <div class="feature-card">
+
+                <div class="feature-number">
+                    02
+                </div>
+
+                <h3>Master Chefs</h3>
+
+                <p>
+                    Internationally trained chefs creating timeless dishes.
+                </p>
+
+            </div>
+
+            <div class="feature-card">
+
+                <div class="feature-number">
+                    03
+                </div>
+
+                <h3>Luxury Interior</h3>
+
+                <p>
+                    Elegant architecture inspired by modern fine dining.
+                </p>
+
+            </div>
+
+            <div class="feature-card">
+
+                <div class="feature-number">
+                    04
+                </div>
+
+                <h3>Premium Service</h3>
+
+                <p>
+                    Every guest receives a personalized dining experience.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ==================================================
+SECTION 05 : CINEMATIC GALLERY
+================================================== -->
+
+<section id="gallery" class="gallery-section">
+
+    <div class="gallery-sticky">
+
+        <div class="gallery-header">
+
+            <span class="section-tag">
+                Experience
+            </span>
+
+            <h2 class="section-title">
+                A Journey Through Luxury
+            </h2>
+
+        </div>
+
+        <div class="gallery-track">
+
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1200">
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1200">
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=1200">
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?w=1200">
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ==================================================
+SECTION 06 : LUXURY TIMELINE
+================================================== -->
+
+<section id="timeline">
+
+    <div class="section-heading">
+
+        <span class="section-tag">
+            Our Journey
+        </span>
+
+        <h2 class="section-title">
+            From Farm To Fine Dining
+        </h2>
+
+    </div>
+
+    <div class="timeline">
+
+        <div class="timeline-line"></div>
+
+        <div class="timeline-progress"></div>
+
+        <div class="timeline-item left">
+
+            <div class="timeline-card">
+
+                <span>01</span>
+
+                <h3>Fresh Harvest</h3>
+
+                <p>
+                    Every morning begins with carefully selected organic ingredients.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="timeline-item right">
+
+            <div class="timeline-card">
+
+                <span>02</span>
+
+                <h3>Chef Selection</h3>
+
+                <p>
+                    Master chefs prepare every ingredient with precision and passion.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="timeline-item left">
+
+            <div class="timeline-card">
+
+                <span>03</span>
+
+                <h3>Signature Cooking</h3>
+
+                <p>
+                    Premium recipes crafted with modern culinary techniques.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="timeline-item right">
+
+            <div class="timeline-card">
+
+                <span>04</span>
+
+                <h3>Luxury Experience</h3>
+
+                <p>
+                    Every guest enjoys an unforgettable dining atmosphere.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ==================================================
+SECTION 07 : INGREDIENTS SHOWCASE
+================================================== -->
+
+<section id="ingredients">
+
+    <div class="section-heading">
+
+        <span class="section-tag">
+            Premium Ingredients
+        </span>
+
+        <h2 class="section-title">
+            Nature At The Heart
+            Of Every Dish
+        </h2>
+
+    </div>
+
+    <div class="ingredient-wrapper">
+
+        <!-- Center -->
+
+        <div class="center-dish">
+
+            <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=900"
+                alt="Dish">
+
+        </div>
+
+        <!-- Floating Cards -->
+
+        <div class="ingredient-card card1">
+
+            <h4>🥩 Wagyu Beef</h4>
+
+            <p>Premium Japanese A5 Selection</p>
+
+        </div>
+
+        <div class="ingredient-card card2">
+
+            <h4>🍃 Fresh Herbs</h4>
+
+            <p>Picked Every Morning</p>
+
+        </div>
+
+        <div class="ingredient-card card3">
+
+            <h4>🧀 Artisan Cheese</h4>
+
+            <p>Imported European Quality</p>
+
+        </div>
+
+        <div class="ingredient-card card4">
+
+            <h4>🍅 Organic Tomato</h4>
+
+            <p>Farm Fresh Ingredients</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ==================================================
+SECTION 08 : LUXURY STATISTICS
+================================================== -->
+
+<section id="stats">
+
+    <div class="section-heading">
+
+        <span class="section-tag">
+            Our Impact
+        </span>
+
+        <h2 class="section-title">
+            Excellence In Numbers
+        </h2>
+
+    </div>
+
+    <div class="stats-grid">
+
+        <div class="stat-card">
+            <h3 class="counter" data-target="25">0</h3>
+            <span>Years Experience</span>
+        </div>
+
+        <div class="stat-card">
+            <h3 class="counter" data-target="120">0</h3>
+            <span>Signature Dishes</span>
+        </div>
+
+        <div class="stat-card">
+            <h3 class="counter" data-target="18">0</h3>
+            <span>International Awards</span>
+        </div>
+
+        <div class="stat-card">
+            <h3 class="counter" data-target="50000">0</h3>
+            <span>Happy Guests</span>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ==================================================
+SECTION 09 : FLOATING TESTIMONIAL WALL
+================================================== -->
+
+<section id="testimonials">
+
+    <div class="section-heading">
+
+        <span class="section-tag">
+            Client Stories
+        </span>
+
+        <h2 class="section-title">
+            Trusted By
+            Every Guest
+        </h2>
+
+    </div>
+
+    <div class="testimonial-wall">
+
+        <div class="review review1">
+            ⭐⭐⭐⭐⭐
+            <h3>Exceptional Experience</h3>
+            <p>
+                Every detail felt luxurious. One of the finest dining
+                experiences we've ever had.
+            </p>
+            <small>— Sophia Williams</small>
+        </div>
+
+        <div class="review review2">
+            ⭐⭐⭐⭐⭐
+            <h3>World Class Service</h3>
+            <p>
+                Elegant atmosphere with unforgettable flavors.
+            </p>
+            <small>— James Carter</small>
+        </div>
+
+        <div class="review review3">
+            ⭐⭐⭐⭐⭐
+            <h3>Beautiful Presentation</h3>
+            <p>
+                Every plate looked like a piece of art.
+            </p>
+            <small>— Emma Brown</small>
+        </div>
+
+        <div class="review review4">
+            ⭐⭐⭐⭐⭐
+            <h3>Highly Recommended</h3>
+            <p>
+                Perfect for luxury dining lovers.
+            </p>
+            <small>— Olivia Scott</small>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ==================================================
+SECTION 10 : MASTER CHEF
+================================================== -->
+
+<section id="chef" class="chef-section">
+
+    <div class="chef-light"></div>
+
+    <div class="chef-content">
+
+        <!-- Left Card -->
+
+        <div class="chef-card left-card">
+
+            <span class="section-tag">
+                Head Chef
+            </span>
+
+            <h3>Michelin Experience</h3>
+
+            <p>
+                More than 20 years crafting world-class fine dining
+                experiences across Europe and Asia.
+            </p>
+
+        </div>
+
+        <!-- Center -->
+
+        <div class="chef-image">
+
+            <img src="https://images.unsplash.com/photo-1600565193348-f74bd3c7ccdf?w=900"
+            alt="Chef">
+
+            <div class="orbit orbit1">
+                Organic
+            </div>
+
+            <div class="orbit orbit2">
+                Premium
+            </div>
+
+            <div class="orbit orbit3">
+                Fresh
+            </div>
+
+        </div>
+
+        <!-- Right Card -->
+
+        <div class="chef-card right-card">
+
+            <span class="section-tag">
+                Signature
+            </span>
+
+            <h3>Creative Cuisine</h3>
+
+            <p>
+                Combining traditional techniques with modern culinary
+                innovation to create unforgettable flavors.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ==================================================
+SECTION 11 : RESERVE EXPERIENCE
+================================================== -->
+
+<section id="reserve" class="reserve-section">
+
+    <div class="reserve-bg-text">
+        AURELIA
+    </div>
+
+    <div class="spotlight"></div>
+
+    <div class="reserve-card">
+
+        <span class="section-tag">
+            Reservation
+        </span>
+
+        <h2 class="reserve-title">
+            Reserve Your
+            Perfect Evening
+        </h2>
+
+        <p class="reserve-text">
+            Experience award-winning cuisine in an atmosphere
+            designed for unforgettable moments.
+        </p>
+
+        <div class="reserve-buttons">
+
+            <a href="#" class="reserve-main-btn">
+                Reserve Now
+            </a>
+
+            <a href="#" class="hero-btn-outline">
+                View Menu
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ==================================================
+SECTION 12 : KNOWLEDGE WALL
+================================================== -->
+
+<section id="knowledge">
+
+    <div class="section-heading">
+
+        <span class="section-tag">
+            Questions
+        </span>
+
+        <h2 class="section-title">
+            Designed To
+            Answer Everything
+        </h2>
+
+    </div>
+
+    <div class="faq-container">
+
+        <div class="faq-item active">
+
+            <button class="faq-btn">
+
+                <span>Do I need a reservation?</span>
+
+                <div class="plus">+</div>
+
+            </button>
+
+            <div class="faq-content">
+
+                <p>
+                    We recommend reservations to ensure every guest
+                    enjoys a seamless luxury dining experience.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="faq-item">
+
+            <button class="faq-btn">
+
+                <span>Are seasonal menus available?</span>
+
+                <div class="plus">+</div>
+
+            </button>
+
+            <div class="faq-content">
+
+                <p>
+                    Yes. Our menu changes throughout the year using
+                    locally sourced seasonal ingredients.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="faq-item">
+
+            <button class="faq-btn">
+
+                <span>Do you host private events?</span>
+
+                <div class="plus">+</div>
+
+            </button>
+
+            <div class="faq-content">
+
+                <p>
+                    We offer premium private dining rooms for corporate,
+                    family and exclusive celebrations.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="faq-item">
+
+            <button class="faq-btn">
+
+                <span>Do you offer chef experiences?</span>
+
+                <div class="plus">+</div>
+
+            </button>
+
+            <div class="faq-content">
+
+                <p>
+                    Guests can enjoy curated tasting menus prepared by
+                    our executive chefs.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ==================================================
+SECTION 13 : LUXURY MARQUEE SHOWCASE
+================================================== -->
+
+<section id="showcase" class="marquee-section">
+
+    <div class="section-heading">
+
+        <span class="section-tag">
+            Visual Experience
+        </span>
+
+        <h2 class="section-title">
+            Crafted To
+            Impress
+        </h2>
+
+    </div>
+
+    <!-- Row 1 -->
+
+    <div class="marquee">
+
+        <div class="marquee-track">
+
+            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=900">
+
+            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=900">
+
+            <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?w=900">
+
+            <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=900">
+
+            <!-- Duplicate -->
+
+            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=900">
+
+            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=900">
+
+            <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?w=900">
+
+            <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=900">
+
+        </div>
+
+    </div>
+
+    <!-- Row 2 -->
+
+    <div class="marquee reverse">
+
+        <div class="marquee-track">
+
+            <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=900">
+
+            <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=900">
+
+            <img src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=900">
+
+            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=900">
+
+            <!-- Duplicate -->
+
+            <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=900">
+
+            <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=900">
+
+            <img src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=900">
+
+            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=900">
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ==================================================
+SECTION 14 : CINEMATIC FOOTER
+================================================== -->
+
+<footer class="footer" id="Contact">
+
+    <div class="footer-glow"></div>
+
+    <h2 class="footer-watermark">
+        AURELIA
+    </h2>
+
+    <div class="footer-content">
+
+        <div class="footer-top">
+
+            <div>
+
+                <span class="section-tag">
+                    Luxury Dining
+                </span>
+
+                <h2 class="footer-title">
+                    Let's Create Your
+                    Next Dining Experience
+                </h2>
+
+            </div>
+
+            <a href="#" class="footer-btn">
+
+                Reserve Table
+
+            </a>
+
+        </div>
+
+        <div class="footer-divider"></div>
+
+        <div class="footer-grid">
+
+            <div>
+
+                <h3>Aurelia</h3>
+
+                <p>
+                    Luxury fine dining crafted with passion,
+                    elegance and unforgettable experiences.
+                </p>
+
+            </div>
+
+            <div>
+
+                <h4>Navigation</h4>
+
+                <a href="#">Home</a>
+                <a href="#">Story</a>
+                <a href="#">Collection</a>
+                <a href="#">Gallery</a>
+
+            </div>
+
+            <div>
+
+                <h4>Contact</h4>
+
+                <p>+92 300 0000000</p>
+                <p>hello@aurelia.com</p>
+                <p>Islamabad, Pakistan</p>
+
+            </div>
+
+            <div>
+
+                <h4>Newsletter</h4>
+
+                <div class="newsletter">
+
+                    <input
+                    type="email"
+                    placeholder="Your Email">
+
+                    <button>
+
+                        Join
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="socials">
+
+            <a href="#">Instagram</a>
+
+            <a href="#">Facebook</a>
+
+            <a href="#">Pinterest</a>
+
+            <a href="#">YouTube</a>
+
+        </div>
+
+        <div class="copyright">
+
+            © 2026 Aurelia. Crafted with Passion.
+
+        </div>
+
+    </div>
+
+    <button id="backTop">
+
+        ↑
+
+    </button>
+
+</footer>
+
+    <script src="js/script.js"></script>
+
+
+
+
+</body>
+
+</html>
